@@ -1,0 +1,81 @@
+Bereich;Name;Wert;Einheit;Notiz
+Spieler;Lebenspunkte;100;HP;Tod bei 0
+Spieler;Laufen;5.2;m/s;
+Spieler;Sprinten;8.2;m/s;kein Ausdauersystem
+Spieler;Springen;6.8;m/s;
+Spieler;Nachladen;1.9;s;
+Spieler;Tragen;6;Wertsachen;
+Spieler;Tod-Geldstrafe;10;Prozent;
+Spieler;Startgeld;150;Geld;
+Spieler;Kleidungsstuecke;2;Stueck;
+Spieler;Umziehen;4;s;
+Waffe;Pistole-Preis;280;Geld;
+Waffe;Pistole-Schaden;26;HP;
+Waffe;Pistole-Magazin;12;Schuss;
+Waffe;Pistole-Schussabstand;0.105;s;
+Waffe;Pistole-Reichweite;150;m;
+Waffe;Schrotflinte-Preis;900;Geld;
+Waffe;Schrotflinte-Schaden;60;HP;nah
+Waffe;Schrotflinte-Magazin;6;Schuss;
+Waffe;Schrotflinte-Schussabstand;0.9;s;
+Waffe;Munition-Pistole;20;Geld;30 Schuss
+Waffe;Munition-Schrot;15;Geld;8 Schuss
+Ausrüstung;Brecheisen;150;Geld;Kasse 30/s
+Ausrüstung;Tarnanzug;600;Geld;Wanted 20 Prozent langsamer
+Ausrüstung;Weste;1200;Geld;halber Schaden, Stufe 2
+Ausrüstung;Kabelbinder;40;Geld;3 Stueck
+Ausrüstung;Kleidung;100;Geld;Ersatz
+Ausrüstung;Fluchtauto;1500;Geld;plus 30 Prozent
+Polizei;Lebenspunkte;70;HP;
+Polizei;Schaden;8;HP;
+Polizei;Schussabstand;1;s;
+Polizei;Streuung;5;Grad;
+Polizei;Sichtweite-Tag;40;m;
+Polizei;Sichtweite-Nacht;30;m;
+Polizei;Sichtweite-Maske;10;m;zusaetzlich
+Polizei;Laermradius-Schuss;60;m;
+Polizei;Laufen-Patrouille;2.6;m/s;
+Polizei;Laufen-Suche;3.2;m/s;
+Polizei;Laufen-Verfolgung;5.5;m/s;
+Polizei;Polizeiauto;80;Prozent;vom Fluchtauto
+Polizei;Entkommen-Abstand;60;m;
+Polizei;Max-Cops;8;Stueck;
+Wanted;Max-Stufe;3;Stufe;
+Wanted;Anstieg-Raub;8;s;pro Stufe
+Wanted;Anstieg-Schuss;0.5;Stufe;
+Wanted;Anstieg-toter-Cop;1;Stufe;
+Wanted;Abkuehlung;30;s;pro Stufe
+Wanted;Cops-Stufe0;2;Stueck;
+Wanted;Cops-Stufe1;4;Stueck;
+Wanted;Cops-Stufe2;6;Stueck;plus Sperre, plus Auto
+Wanted;Cops-Stufe3;8;Stueck;plus Auto
+Ziel;Kiosk-Kasse;150;Geld;
+Ziel;Kiosk-Anruf;4;s;
+Ziel;Tankstelle-Kasse;300;Geld;
+Ziel;Tankstelle-Anruf;4;s;
+Ziel;Privathaus-Wertsachen;3;Stueck;
+Ziel;Privathaus-Griff;2.5;s;
+Ziel;Privathaus-Alarm;6;s;
+Ziel;Juwelier-Wertsachen;5;Stueck;
+Ziel;Juwelier-Griff;3;s;
+Ziel;Ziel-Sperre;10;Spielminuten;
+Beute;Kasse-Rate;20;Geld/s;
+Beute;Kasse-Rate-Brecheisen;30;Geld/s;
+Beute;Nacht-Multiplikator;1.5;Faktor;
+Beute;Hehler-Anteil;60;Prozent;
+Beute;Schmuck-Wert;200-500;Geld;
+Beute;Elektronik-Wert;80-200;Geld;
+Beute;Uhr-Wert;250;Geld;
+Beute;Silberbesteck-Wert;150;Geld;
+Zeit;Tag;25;Minuten;
+Zeit;Nacht;15;Minuten;
+Zeit;Zyklus;40;Minuten;
+Zeit;Daemmerung;20;s;
+Zeit;Darknet-Lieferung;2;Spielminuten;
+Zeit;Darknet-Aufschlag;20;Prozent;
+Auto;Hoechstgeschwindigkeit;20;m/s;
+Auto;Fluchtauto;26;m/s;
+Auto;Polizeiauto;16;m/s;
+Karte;Flaeche;250x250;m;
+Karte;Kulisse-Haeuser;6-8;Stueck;
+Karte;Wohnung-Kiosk;60;m;

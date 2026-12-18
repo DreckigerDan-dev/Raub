@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500">
+<rect x="0.0" y="0.0" width="1200.0" height="1500.0" fill="#f4f1e8"/>
+<text x="100.0" y="52.0" font-size="28.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">Kleinstadt – Grundriss Stufe 1 (Grau-Vorlage)</text>
+<text x="100.0" y="80.0" font-size="14.0" fill="#3a3f47" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Stadt 250 × 250 m · Raster 10 m · Norden ist oben · Koordinaten in Metern, Mitte = 0/0</text>
+<text x="880.0" y="34.0" font-size="12.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">Ganze Welt: 700 × 400 m</text>
+<rect x="880.0" y="44.0" width="280.0" height="160.0" fill="294d6b" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="970.0" y="74.0" width="100.0" height="100.0" fill="3d4738" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="888.0" y="84.0" width="64.0" height="80.0" fill="3d4738" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1088.0" y="84.0" width="64.0" height="80.0" fill="3d4738" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="952.0" y="121.6" width="18.0" height="4.8" fill="5c5c63" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="952.0" y="121.5" width="18.0" height="0.1" fill="b8b8bd" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="952.0" y="126.4" width="18.0" height="0.1" fill="b8b8bd" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="970.4" y="121.6" width="0.5" height="4.8" fill="cc4d33" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1070.0" y="121.6" width="18.0" height="4.8" fill="5c5c63" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1070.0" y="121.5" width="18.0" height="0.1" fill="b8b8bd" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1070.0" y="126.4" width="18.0" height="0.1" fill="b8b8bd" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1069.2" y="121.6" width="0.5" height="4.8" fill="cc4d33" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="918.0" y="101.0" width="16.0" height="10.0" fill="9e998f" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="901.6" y="136.8" width="8.8" height="6.4" fill="9e998f" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="942.4" y="144.4" width="3.2" height="3.2" fill="9e998f" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1103.6" y="102.0" width="4.8" height="4.0" fill="bda899" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1131.6" y="104.0" width="4.8" height="4.0" fill="bda899" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1107.6" y="144.0" width="4.8" height="4.0" fill="bda899" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<rect x="1132.2" y="136.4" width="3.6" height="3.2" fill="bda899" stroke="#000000" stroke-opacity="0.2" stroke-width="0.5"/>
+<text x="1020.0" y="216.0" font-size="11.0" fill="#3a3f47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Mitte: Stufe 1 · West: Stufe 2 · Ost: Stufe 3</text>
+<rect x="100.0" y="240.0" width="1000.0" height="1000.0" fill="3d4738" stroke="#1f2328" stroke-opacity="0.5" stroke-width="2"/>
+<line x1="100.0" y1="240.0" x2="100.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="240.0" x2="1100.0" y2="240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="140.0" y1="240.0" x2="140.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="280.0" x2="1100.0" y2="280.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="180.0" y1="240.0" x2="180.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="320.0" x2="1100.0" y2="320.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="220.0" y1="240.0" x2="220.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="360.0" x2="1100.0" y2="360.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="260.0" y1="240.0" x2="260.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="400.0" x2="1100.0" y2="400.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="300.0" y1="240.0" x2="300.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="440.0" x2="1100.0" y2="440.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="340.0" y1="240.0" x2="340.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="480.0" x2="1100.0" y2="480.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="380.0" y1="240.0" x2="380.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="520.0" x2="1100.0" y2="520.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="420.0" y1="240.0" x2="420.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="560.0" x2="1100.0" y2="560.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="460.0" y1="240.0" x2="460.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="600.0" x2="1100.0" y2="600.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="500.0" y1="240.0" x2="500.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="640.0" x2="1100.0" y2="640.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="540.0" y1="240.0" x2="540.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="680.0" x2="1100.0" y2="680.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="580.0" y1="240.0" x2="580.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="720.0" x2="1100.0" y2="720.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="620.0" y1="240.0" x2="620.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="760.0" x2="1100.0" y2="760.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="660.0" y1="240.0" x2="660.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="800.0" x2="1100.0" y2="800.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="700.0" y1="240.0" x2="700.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="840.0" x2="1100.0" y2="840.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="740.0" y1="240.0" x2="740.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="880.0" x2="1100.0" y2="880.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="780.0" y1="240.0" x2="780.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="920.0" x2="1100.0" y2="920.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="820.0" y1="240.0" x2="820.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="960.0" x2="1100.0" y2="960.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="860.0" y1="240.0" x2="860.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1000.0" x2="1100.0" y2="1000.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="900.0" y1="240.0" x2="900.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1040.0" x2="1100.0" y2="1040.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="940.0" y1="240.0" x2="940.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1080.0" x2="1100.0" y2="1080.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="980.0" y1="240.0" x2="980.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1120.0" x2="1100.0" y2="1120.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1020.0" y1="240.0" x2="1020.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1160.0" x2="1100.0" y2="1160.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1060.0" y1="240.0" x2="1060.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1200.0" x2="1100.0" y2="1200.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1100.0" y1="240.0" x2="1100.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100.0" y1="1240.0" x2="1100.0" y2="1240.0" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+<rect x="100.0" y="696.0" width="1000.0" height="20.0" fill="85858a"/>
+<rect x="100.0" y="764.0" width="1000.0" height="20.0" fill="85858a"/>
+<rect x="316.0" y="420.0" width="20.0" height="640.0" fill="85858a"/>
+<rect x="384.0" y="420.0" width="20.0" height="640.0" fill="85858a"/>
+<rect x="796.0" y="420.0" width="20.0" height="640.0" fill="85858a"/>
+<rect x="864.0" y="420.0" width="20.0" height="640.0" fill="85858a"/>
+<rect x="100.0" y="716.0" width="1000.0" height="48.0" fill="47474f"/>
+<rect x="336.0" y="420.0" width="48.0" height="640.0" fill="47474f"/>
+<rect x="816.0" y="420.0" width="48.0" height="640.0" fill="47474f"/>
+<rect x="424.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="456.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="488.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="520.0" y="676.0" width="32.0" height="32.0" fill="c7ad73" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="552.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="584.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="616.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="648.0" y="676.0" width="32.0" height="32.0" fill="bf9985" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="680.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="712.0" y="676.0" width="32.0" height="32.0" fill="9499a3" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="626.0" y="810.0" width="28.0" height="20.0" fill="8cadcc" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="511.2" y="800.0" width="1.6" height="40.0" fill="99856b" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="559.2" y="800.0" width="1.6" height="40.0" fill="99856b" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="512.0" y="839.2" width="48.0" height="1.6" fill="99856b" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="512.0" y="799.2" width="16.0" height="1.6" fill="99856b" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="544.0" y="799.2" width="16.0" height="1.6" fill="99856b" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="280.0" y="654.0" width="40.0" height="28.0" fill="cc8c66" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="268.0" y="686.0" width="64.0" height="36.0" fill="d9d9de" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="275.2" y="687.2" width="1.6" height="1.6" fill="d9d9de" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="275.2" y="719.2" width="1.6" height="1.6" fill="d9d9de" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="323.2" y="687.2" width="1.6" height="1.6" fill="d9d9de" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="323.2" y="719.2" width="1.6" height="1.6" fill="d9d9de" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="286.0" y="702.6" width="4.0" height="2.8" fill="9e574d" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="310.0" y="702.6" width="4.0" height="2.8" fill="9e574d" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="854.0" y="654.0" width="36.0" height="28.0" fill="b885c7" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="644.0" y="900.0" width="72.0" height="40.0" fill="6b94d9" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="440.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">1</text>
+<text x="472.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">2</text>
+<text x="504.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">3</text>
+<text x="568.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">5</text>
+<text x="600.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">6</text>
+<text x="632.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">7</text>
+<text x="696.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">9</text>
+<text x="728.0" y="695.0" font-size="9.0" fill="#2a2e35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">10</text>
+<text x="536.0" y="656.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Kiosk</text>
+<text x="664.0" y="656.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Privathaus</text>
+<text x="300.0" y="632.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Tankstelle</text>
+<text x="872.0" y="632.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Juwelier</text>
+<text x="640.0" y="790.4" font-size="13.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Wohnung</text>
+<text x="536.0" y="860.8" font-size="13.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Hehler-Hof</text>
+<text x="680.0" y="960.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#f4f1e8" stroke-width="4" stroke-linejoin="round" font-weight="bold">Polizeiwache</text>
+<text x="116.0" y="744.0" font-size="12.0" fill="#e8e8ee" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#1c1c20" stroke-width="3" stroke-linejoin="round" font-weight="bold">Hauptstraße 12 m</text>
+<text x="360.0" y="1072.0" font-size="11.0" fill="#e8e8ee" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#1c1c20" stroke-width="3" stroke-linejoin="round" font-weight="bold">Nebenstraße 12 m</text>
+<text x="840.0" y="1072.0" font-size="11.0" fill="#e8e8ee" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" paint-order="stroke" stroke="#1c1c20" stroke-width="3" stroke-linejoin="round" font-weight="bold">Nebenstraße 12 m</text>
+<polygon points="1140,258 1130,286 1140,279 1150,286" fill="#1f2328"/>
+<text x="1140.0" y="250.0" font-size="14.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">N</text>
+<circle cx="640.0" cy="821.6" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="640.0" y1="821.6" x2="640.0" y2="847.6" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="640.0" cy="847.6" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="640.0" y="851.1" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">1</text>
+<circle cx="536.0" cy="820.0" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="536.0" cy="820.0" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="536.0" y="823.5" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">2</text>
+<circle cx="536.0" cy="698.4" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="536.0" y1="698.4" x2="520.0" y2="724.4" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="520.0" cy="724.4" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="520.0" y="727.9" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">3</text>
+<circle cx="540.8" cy="698.4" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="540.8" y1="698.4" x2="556.8" y2="724.4" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="556.8" cy="724.4" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="556.8" y="727.9" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">4</text>
+<circle cx="290.0" cy="678.4" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="290.0" y1="678.4" x2="290.0" y2="702.4" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="290.0" cy="702.4" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="290.0" y="705.9" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">5</text>
+<circle cx="872.0" cy="670.4" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="872.0" y1="670.4" x2="894.0" y2="690.4" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="894.0" cy="690.4" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="894.0" y="693.9" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">6</text>
+<circle cx="664.0" cy="680.0" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="664.0" y1="680.0" x2="688.0" y2="688.0" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="688.0" cy="688.0" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="688.0" y="691.5" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">7</text>
+<circle cx="656.0" cy="897.6" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="656.0" y1="897.6" x2="656.0" y2="875.6" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="656.0" cy="875.6" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="656.0" y="879.1" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">8</text>
+<circle cx="680.0" cy="897.6" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="680.0" y1="897.6" x2="680.0" y2="875.6" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="680.0" cy="875.6" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="680.0" y="879.1" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">9</text>
+<circle cx="704.0" cy="897.6" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="704.0" y1="897.6" x2="704.0" y2="875.6" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="704.0" cy="875.6" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="704.0" y="879.1" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">10</text>
+<circle cx="106.0" cy="740.0" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="106.0" y1="740.0" x2="106.0" y2="766.0" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="106.0" cy="766.0" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="106.0" y="769.5" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">11</text>
+<circle cx="1094.0" cy="740.0" r="2.5" fill="#ffd54a" stroke="#1f2328" stroke-width="1"/>
+<line x1="1094.0" y1="740.0" x2="1094.0" y2="766.0" stroke="#ffd54a" stroke-width="1.5"/>
+<circle cx="1094.0" cy="766.0" r="9" fill="#ffd54a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1094.0" y="769.5" font-size="10.0" fill="#1f2328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">12</text>
+<text x="100.0" y="1292.0" font-size="16.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="bold">Marker (Marker3D in der Szene)</text>
+<text x="100.0" y="1324.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M1  ApartmentStart  (10, 20.4) – Spielerstart in der Wohnung</text>
+<text x="100.0" y="1352.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M2  HehlerHof  (-16, 20) – Beute verkaufen und kaufen</text>
+<text x="100.0" y="1380.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M3  KioskTheke  (-16, -10.4) – Tresen im Kiosk</text>
+<text x="100.0" y="1408.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M4  KioskKasse  (-14.8, -10.4) – Kasse Kiosk (150 Geld)</text>
+<text x="100.0" y="1436.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M5  TankstelleKasse  (-77.5, -15.4) – Kasse Tankstelle (300 Geld)</text>
+<text x="100.0" y="1464.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M6  JuwelierVitrine  (68, -17.4) – Vitrine Juwelier</text>
+<text x="620.0" y="1324.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M7  PrivathausBeute  (16, -15) – Beute im Privathaus</text>
+<text x="620.0" y="1352.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M8  CopSpawn_1  (14, 39.4) – Polizei startet hier</text>
+<text x="620.0" y="1380.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M9  CopSpawn_2  (20, 39.4) – Polizei startet hier</text>
+<text x="620.0" y="1408.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M10  CopSpawn_3  (26, 39.4) – Polizei startet hier</text>
+<text x="620.0" y="1436.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M11  Sperre_West  (-123.5, 0) – Bruecke West, offen ab Stufe 2</text>
+<text x="620.0" y="1464.0" font-size="13.0" fill="#1f2328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">M12  Sperre_Ost  (123.5, 0) – Bruecke Ost, offen ab Stufe 3</text>
+</svg>
