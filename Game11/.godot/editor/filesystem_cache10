@@ -1,0 +1,73 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797608616
+::res://data/::1797608589
+werte.csv::Translation::5995836781715477862::1797608589::1797608620::1::::<><><>0<>0<>8aa43bfe19262497de99b0e89a18aa98<>::
+::res://docs/::1797608589
+GRUNDRISS.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+grundriss.svg::CompressedTexture2D::5885027278901897155::1797608589::1797608620::1::::<><><>0<>0<>0f4f0f53cfb563d550d17c38c3eb2619<>res://.godot/imported/grundriss.svg-2ef6146a677d81c52a7cfed2ad8fc346.ctex::
+PLAN.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+SPIEL_ZUSAMMENFASSUNG.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://Game/::1797608589
+Willkommen.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://game vault/::1797608589
+Raubziele.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Willkommen.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://scenes/::1797608589
+city_grundriss.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scenes/player.tscn<>res://scripts/player.gd
+hud.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scripts/hud.gd
+main.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scenes/player.tscn<>res://scenes/hud.tscn<>res://scripts/city.gd
+player.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scripts/player.gd
+street_test.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scenes/player.tscn<>res://scenes/hud.tscn<>res://scripts/street_test.gd
+target.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scripts/target.gd
+test_range.tscn::PackedScene::-1::1797608589::0::1::::<><><>0<>0<><>::res://scenes/player.tscn<>res://scenes/hud.tscn<>res://scripts/test_arena.gd
+::res://scripts/::1797608589
+city.gd::GDScript::1719571992085442193::1797608589::0::1::::<>Node3D<><>0<>0<><>::
+hud.gd::GDScript::1750867684896483674::1797608589::0::1::::<>CanvasLayer<><>0<>0<><>::
+player.gd::GDScript::5079020342468011702::1797608589::0::1::::<>CharacterBody3D<><>0<>0<><>::
+street_test.gd::GDScript::432832106367339611::1797608589::0::1::::<>Node3D<><>0<>0<><>::
+target.gd::GDScript::5081387878401988302::1797608589::0::1::::<>RigidBody3D<><>0<>0<><>::
+test_arena.gd::GDScript::2015476448942333747::1797608589::0::1::::<>Node3D<><>0<>0<><>::
+textures.gd::GDScript::4243591211433999676::1797608589::0::1::::<>RefCounted<><>0<>0<><>::
+::res://tools/::1797608589
+build_grundriss.gd::GDScript::3474734712591661377::1797608589::0::1::::<>SceneTree<><>0<>0<><>::
+check_city.gd::GDScript::185007777073506278::1797608589::0::1::::<>SceneTree<><>0<>0<><>::
+check_grundriss.gd::GDScript::2817163072830441709::1797608589::0::1::::<>SceneTree<><>0<>0<><>::
+check_scene.gd::GDScript::12269444544498695::1797608589::0::1::::<>SceneTree<><>0<>0<><>::
+check_textures.gd::GDScript::8563537660654155566::1797608589::0::1::::<>SceneTree<><>0<>0<><>::
+::res://vault/::1797608589
+00 Start.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/01 Vision/::1797608589
+Stufenplan.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Vision.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/02 Welt/::1797608589
+Beute und Hehler.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Darknet.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Geiseln und Kabelbinder.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Karte.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Maske und Erkannt-Werden.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Tag und Nacht.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Wohnung.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/03 Spielschleife/::1797608589
+Auto.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Cops KI.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Erste 10 Minuten.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Geld und Upgrades.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Kernschleife.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Raub.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Waffen und Ausrüstung.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Wanted und Polizei.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Ziele und Schwierigkeit.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/04 Technik/::1797608589
+Grafik und Assets.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Meilensteine.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Nicht in Version 1.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Steuerung.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Technik und Aufbau.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/05 Entscheidungen/::1797608589
+Entscheidungen.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Feature-Liste.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/06 Offene Fragen/::1797608589
+Offene Fragen.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+::res://vault/07 Daten/::1797608589
+Zahlen und Werte.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
+Übersicht.md::TextFile::-1::1797608589::0::1::::<><><>0<>0<><>::
